@@ -1,20 +1,20 @@
 {
-  "name": "spectomate",
-  "package": "spectomate",
-  "version": "1.0.0",
-  "title": "مكتبة spectomate — مكتبة spectomate للغة APL للغة APL",
-  "description": "مكتبة spectomate للغة APL. كلمات عربية للغة APL تلف حزمة spectomate.",
-  "entry": "spectomate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spectomate"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spectomate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spectomate"
+ "name": "spectomate",
+ "package": "spectomate",
+ "version": "1.0.0",
+ "title": "مكتبة spectomate للغة APL",
+ "description": "مكتبة spectomate للغة APL. كلمات عربية للغة APL تلف حزمة spectomate.",
+ "entry": "spectomate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spectomate"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spectomate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spectomate"
 }
